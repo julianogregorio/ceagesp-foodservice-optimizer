@@ -14,7 +14,7 @@
 
 ## 🔗 Acesso Rápido às Entregas
 
-* **📊 Dashboard Interativo (Streamlit Cloud):** `[https://ceagesp-foodservice.streamlit.app]`
+* **📊 Dashboard Interativo (Streamlit Cloud):** `https://ceagesp-foodservice.streamlit.app`
 * **📓 Notebook Analítico Completo:** [`ceasa-prohort.ipynb`](./ceasa-prohort.ipynb)
 
 ---
